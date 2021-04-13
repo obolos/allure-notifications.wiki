@@ -9,4 +9,18 @@ Remember <b>telegram chat id</b>, you can find here -> https://api.telegram.org/
 3. Run it after allure-report is generated, 
 for example Jenkins postbuild task (Post build plugin required https://plugins.jenkins.io/postbuild-task/): <br/>
 
-![jenkins config](readme_images/jenkins_config.png)
+![jenkins config](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/jenkins_config.png)
+
+```
+java  \
+"-Dchat.id=-1053872341..." \
+"-Dbot.token=${SECRET}" \
+"-Dproject.name=${JOB_BASE_NAME}" \
+"-Dbuild.launch.name=${SOME_LAUNCH_NAME}" \
+"-Dbuild.env=${ENVIRONMENT}" \
+"-Dbuild.report.link=${BUILD_URL}" \ <- jenkins environment var
+"-Dlang=en" \
+"-Denable.chart=true" \
+"-Dallure.report.folder=./allure-report/" \
+-jar allure-notifications-2.2.1.jar
+```
