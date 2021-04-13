@@ -1,13 +1,18 @@
-1. Create telegram bot in @BotFather and add it to your telegram chat (with admin permissions).<br/>
+### 1. Create telegram bot add it to your telegram chat
+* Chat with @BotFather (with respect) and he will give you a bot
 * Remember <b>telegram bot secret</b><br/>
-* Remember <b>telegram chat id</b>, you can find here -> https://api.telegram.org/bot{telegram_bot_secret}/getUpdates (bot needs admin rights)<br/>
-2. Download latest release https://github.com/qa-guru/allure-notifications/releases<br/> 
-or build .jar yourself: `gradle jar` -> build/libs/allure-notifications-*.jar <br/>
-3. Put allure-notifications-*.jar in your in your autotests project root (sorry, but kiss). <br/>
-4. Run it after allure-report is generated, 
-for example Jenkins postbuild task (Post build plugin required https://plugins.jenkins.io/postbuild-task/): <br/>
+* Add bot to your telegram chat (with admin permissions)<br/>
+* Get <b>telegram chat id</b>, you can find it here -> https://api.telegram.org/bot{telegram_bot_secret}/getUpdates<br/>
+### 2. Add allure-notifications.jar to your autotests project<br/>
+* Download latest release https://github.com/qa-guru/allure-notifications/releases
+or build .jar yourself:<br/>
+`gradle jar` -> `build/libs/allure-notifications-*.jar`
+* Put allure-notifications-*.jar in your in your autotests project root (sorry, but kiss).
+### 3. Configure Jenkins (for example)
+* Install Post build plugin https://plugins.jenkins.io/postbuild-task:
+* Run .jar in postbuild task, after allure-report is generated (!!!).<br/> 
 
-![jenkins config](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/jenkins_config.png)
+![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/jenkins_config.png)
 
 ```
 java  \
