@@ -12,11 +12,11 @@ for example Jenkins postbuild task (Post build plugin required https://plugins.j
 ```
 java  \
 "-Dchat.id=-1053872341..." \
-"-Dbot.token=${SECRET}" \
-"-Dproject.name=${JOB_BASE_NAME}" \
-"-Dbuild.launch.name=${SOME_LAUNCH_NAME}" \
-"-Dbuild.env=${ENVIRONMENT}" \
-"-Dbuild.report.link=${BUILD_URL}" \ <- jenkins environment var
+"-Dbot.token=1265622901:AAHTwGNmvuqc..." \
+"-Dproject.name=${JOB_BASE_NAME}" \             <- jenkins environment var
+"-Dbuild.launch.name=Some release 2.0" \
+"-Dbuild.env=https://prod.your.site" \
+"-Dbuild.report.link=${BUILD_URL}" \            <- jenkins environment var
 "-Dlang=en" \
 "-Denable.chart=true" \
 "-Dallure.report.folder=./allure-report/" \
