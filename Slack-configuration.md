@@ -24,7 +24,7 @@
 * Go to APP profile and add it to channel<br/>
 ![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_9.png)
 ![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_10.png)
-### 4. Add **allure-notifications.jar** to your autotests project<br/>
+### 4. Add allure-notifications.jar to your autotests project<br/>
 * Download latest release https://github.com/qa-guru/allure-notifications/releases
 or build .jar yourself:<br/>
 `gradle jar` -> `build/libs/allure-notifications-*.jar`
