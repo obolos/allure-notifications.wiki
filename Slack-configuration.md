@@ -1,7 +1,7 @@
 1. Create APP
 2. Create new channel in your Workspace
 3. Add your APP to channel
-4. Configure CI
+4. Configure your autotests project and CI
 
 ### 1. Create APP
 * Go to https://api.slack.com/apps & click Create New App <br/>
@@ -23,7 +23,12 @@
 * Go to APP profile and add it to channel<br/>
 ![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_9.png)
 ![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_10.png)
-### 4. Configure CI<br/>
+### 4. Configure your autotests project and CI<br/>
+* Download latest release https://github.com/qa-guru/allure-notifications/releases
+or build .jar yourself: gradle jar -> build/libs/allure-notifications-*.jar
+* Put allure-notifications-*.jar in your in your autotests project root (sorry, but kiss).
+* Run it as postbuild task, after allure-report is generated.<br/> 
+For example, Jenkins postbuild task (Post build plugin required https://plugins.jenkins.io/postbuild-task/):
 ![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/jenkins_config.png)
 ```
 java  \
