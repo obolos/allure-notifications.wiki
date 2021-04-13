@@ -1,5 +1,3 @@
-<h6>Telegram config</h6>
-
 0. Create telegram bot in @BotFather and add it to your telegram chat (with admin permissions).<br/>
 Remember <b>telegram bot secret</b><br/>
 Remember <b>telegram chat id</b>, you can find here -> https://api.telegram.org/bot{telegram_bot_secret}/getUpdates (bot needs admin rights)<br/>
