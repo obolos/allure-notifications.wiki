@@ -26,11 +26,11 @@
 ![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_10.png)
 ### 4. Add **allure-notifications.jar** to your autotests project<br/>
 * Download latest release https://github.com/qa-guru/allure-notifications/releases
-or build .jar yourself: gradle jar -> build/libs/allure-notifications-*.jar
+or build .jar yourself: `gradle jar` -> `build/libs/allure-notifications-*.jar`
 * Put allure-notifications-*.jar in your in your autotests project root (sorry, but kiss).
 ### 5. Configure Jenkins (for example)
 * Install Post build plugin https://plugins.jenkins.io/postbuild-task:
-* Run .jar as postbuild task, after allure-report is generated (!!!).<br/> 
+* Run .jar in postbuild task, after allure-report is generated (!!!).<br/> 
 ![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/jenkins_config.png)
 ```
 java  \
