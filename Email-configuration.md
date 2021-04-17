@@ -1,7 +1,8 @@
 ### 1. Get mail server configuration, for gmail it looks like
 SMTP_SERVER = smtp.gmail.com<br/>
 SMTP_PORT = 465<br/>
-and "from mail" credentials - username & password<br/>
+and "from mail" credentials - username & password<br/><br/>
+"To mail" can be set as a list - a@a.a, b@b.b, c@c.c ...<br/>
 ### 2. Add allure-notifications.jar to your autotests project<br/>
 * Download latest release https://github.com/qa-guru/allure-notifications/releases
 or build .jar yourself:<br/>
