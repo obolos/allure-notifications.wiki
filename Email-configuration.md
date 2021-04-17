@@ -1,13 +1,11 @@
 ### 1. Get "from address" configuration, for gmail it looks like
--Dmail.host=smtp.gmail.com
+SMTP_SERVER = 
+SMTP_PORT = 
+and l
  -Dmail.port=465
  -Dmail.username=noreplyallurereport@gmail.com
  -Dmail.password=qzwxecrvtb123456789
  -Dmail.to=
-* Chat with @BotFather (with respect) and he will give you a bot
-* Remember <b>telegram bot secret</b><br/>
-* Add bot to your telegram chat (with admin permissions)<br/>
-* Get <b>telegram chat id</b>, you can find it here -> https://api.telegram.org/bot{telegram_bot_secret}/getUpdates<br/>
 ### 2. Add allure-notifications.jar to your autotests project<br/>
 * Download latest release https://github.com/qa-guru/allure-notifications/releases
 or build .jar yourself:<br/>
