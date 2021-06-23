@@ -46,5 +46,5 @@
   }
 }
 ```
-* Save conversation Id, Bot Id and Bot Name
+* Save serviceUrl, conversation Id, Bot Id and Bot Name
 * Input them in configuration file
