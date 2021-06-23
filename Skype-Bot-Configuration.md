@@ -46,5 +46,5 @@
   }
 }
 ```
-* Save serviceUrl, conversation Id, Bot Id and Bot Name
+* Save serviceUrl (without `https://`), conversation Id, Bot Id and Bot Name
 * Input them in configuration file
