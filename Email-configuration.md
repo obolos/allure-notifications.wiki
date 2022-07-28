@@ -92,7 +92,7 @@ java  \
 -jar allure-notifications-2.2.1.jar
 ```
 
-# 4. Email Notification Example
+# 4. Email notification example
 
 ![Image 6](https://user-images.githubusercontent.com/108834841/181620854-df036630-345b-4025-b8ea-4dfef8305919.png)
 
