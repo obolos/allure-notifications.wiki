@@ -1,4 +1,4 @@
-### 1. Email notification configuration
+# 1. Email notification configuration
 
 To receive email notifications, you need to fill in the part of the configuration file responsible for sending emails.
 
@@ -15,25 +15,37 @@ Configuration template for email notifications:
     "recipient": "..."  
 }
 ``` 
+Next, we will consider setting up email notifications using the gmail mail service as an example:
 
-Next, we will consider setting up email notifications using the gmail mail service as an example.
-1. First you need to generate a password
-2. Go to https://myaccount.google.com/security
-3. Choose "App Passwords"
+* "host" - For gmail it is "smtp.gmail.com"
+
+* "port" - We use 465
+
+* "username" - gmail name
+
+* "password":
+1. Go to https://myaccount.google.com/security
+2. Choose "App Passwords"
 
 ![Image 3](https://user-images.githubusercontent.com/108834841/181620306-3762d1f0-b02d-45b1-96b4-0b07c65a4d9d.png)
 
-4. In the "Select app" field, select "Mail"
-5. In the "Select device" field, select "Windows computer"
-6. Click the "Generate" button
+3. In the "Select app" field, select "Mail"
+4. In the "Select device" field, select "Windows computer"
+5. Click the "Generate" button
 
 ![Image 4](https://user-images.githubusercontent.com/108834841/181620611-aa6d1695-1765-4a26-86a0-cc20bdd74b35.png)
 
-7. Add the generated password to the "password" field of the configuration file
+6. Add the generated password to the "password" field of the configuration file
 
 ![Image 5](https://user-images.githubusercontent.com/108834841/181620673-3e3c3cfb-aa74-4407-be47-6561d46a1981.png)
 
-9. Fill in the remaining fields (In the "recipient" field, you can specify a list of email addresses - a@a.a, b@b.b, c@c.c ...)
+* "securityProtocol": (optional: can be omitted or set to null) - one of the following security protocols:
+   * SSL - use SSL to connect (make sure the SSL port is used)
+   * STARTTLS - use of the STARTTLS command (if supported by the server) to switch the connection
+
+* "from" - gmail name
+
+* "recipient" - In the "recipient" field, you can specify a list of email addresses - a@a.a, b@b.b, c@c.c ...
 
 The final configuration will look like this:
 
@@ -50,19 +62,13 @@ The final configuration will look like this:
 }
 ``` 
 
-
-
-
-
-
-
-
-### 2. Add allure-notifications.jar to your autotests project<br/>
+# 2. Add allure-notifications.jar to your autotests project<br/>
 * Download latest release https://github.com/qa-guru/allure-notifications/releases
 or build .jar yourself:<br/>
 `gradle jar` -> `build/libs/allure-notifications-*.jar`
 * Put allure-notifications-*.jar in your in your autotests project root (sorry, but kiss).
-### 3. Configure Jenkins (for example)
+
+# 3. Configure Jenkins (for example)
 * Install Post build plugin https://plugins.jenkins.io/postbuild-task:
 * Run .jar in postbuild task, after allure-report is generated (!!!).<br/> 
 
@@ -86,7 +92,7 @@ java  \
 -jar allure-notifications-2.2.1.jar
 ```
 
-### 4. Email Notification Example
+# 4. Email Notification Example
 
 ![Image 6](https://user-images.githubusercontent.com/108834841/181620854-df036630-345b-4025-b8ea-4dfef8305919.png)
 
