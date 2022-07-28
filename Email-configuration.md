@@ -17,11 +17,11 @@ Configuration template for email notifications:
 ``` 
 Next, we will consider setting up email notifications using the gmail mail service as an example:
 
-* "host" - For gmail it is "smtp.gmail.com"
+* "host" - The SMTP server to connect to. For gmail it is "smtp.gmail.com"
 
-* "port" - We use 465
+* "port" - The SMTP server port to connect to. We use 465
 
-* "username" - gmail name
+* "username" - User to authenticate to the SMTP server. We use gmail name
 
 * "password":
 1. Go to https://myaccount.google.com/security
@@ -41,11 +41,11 @@ Next, we will consider setting up email notifications using the gmail mail servi
 
 * "securityProtocol": (optional: can be omitted or set to null) - one of the following security protocols:
    * SSL - use SSL to connect (make sure the SSL port is used)
-   * STARTTLS - use of the STARTTLS command (if supported by the server) to switch the connection
+   * STARTTLS - use of the STARTTLS command (if supported by the server) to switch the connection to a TLS-protected connection before issuing any login commands. If the server does not support STARTTLS, the connection continues without the use of TLS
 
-* "from" - gmail name
+* "from" - Email address to use for SMTP MAIL command, this sets the envelope return address. We use gmail name.
 
-* "recipient" - In the "recipient" field, you can specify a list of email addresses - a@a.a, b@b.b, c@c.c ...
+* "recipient" - Comma-separated list of recipient email addresses (_In the "recipient" field, you can specify a list of email addresses - a@a.a, b@b.b, c@c.c ..._)
 
 The final configuration will look like this:
 
