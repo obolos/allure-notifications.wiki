@@ -1,8 +1,62 @@
-### 1. Get mail server configuration, for gmail it looks like
-SMTP_SERVER = smtp.gmail.com<br/>
-SMTP_PORT = 465<br/>
-and "from mail" credentials - username & password<br/><br/>
-"To mail" can be set as a list - a@a.a, b@b.b, c@c.c ...<br/>
+### 1. Email notification configuration
+
+To receive email notifications, you need to fill in the part of the configuration file responsible for sending emails.
+
+Configuration template for email notifications:
+```
+"mail": 
+{  
+    "host": "...",
+    "port": "...",
+    "username": "...",
+    "password": "...",
+    "securityProtocol": "...",
+    "from": "...",
+    "recipient": "..."  
+}
+``` 
+
+Next, we will consider setting up email notifications using the gmail mail service as an example.
+1. First you need to generate a password
+2. Go to https://myaccount.google.com/security
+3. Choose "App Passwords"
+
+![Image 3](https://user-images.githubusercontent.com/108834841/181620306-3762d1f0-b02d-45b1-96b4-0b07c65a4d9d.png)
+
+4. In the "Select app" field, select "Mail"
+5. In the "Select device" field, select "Windows computer"
+6. Click the "Generate" button
+
+![Image 4](https://user-images.githubusercontent.com/108834841/181620611-aa6d1695-1765-4a26-86a0-cc20bdd74b35.png)
+
+7. Add the generated password to the "password" field of the configuration file
+
+![Image 5](https://user-images.githubusercontent.com/108834841/181620673-3e3c3cfb-aa74-4407-be47-6561d46a1981.png)
+
+9. Fill in the remaining fields (In the "recipient" field, you can specify a list of email addresses - a@a.a, b@b.b, c@c.c ...)
+
+The final configuration will look like this:
+
+```
+"mail": 
+{  
+    "host": "smtp.gmail.com",
+    "port": "465",
+    "username": "mail1@gmail.com",
+    "password": "abcqwertyabc",
+    "securityProtocol": "SSL",
+    "from": "mail1@gmail.ru",
+    "recipient": "mail2@mail.com, mail3@mail.com, mail4@mail.com"  
+}
+``` 
+
+
+
+
+
+
+
+
 ### 2. Add allure-notifications.jar to your autotests project<br/>
 * Download latest release https://github.com/qa-guru/allure-notifications/releases
 or build .jar yourself:<br/>
@@ -31,3 +85,8 @@ java  \
 "-Dallure.report.folder=./allure-report/" \
 -jar allure-notifications-2.2.1.jar
 ```
+
+### 4. Email Notification Example
+
+![Image 6](https://user-images.githubusercontent.com/108834841/181620854-df036630-345b-4025-b8ea-4dfef8305919.png)
+
