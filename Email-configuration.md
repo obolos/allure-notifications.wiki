@@ -1,6 +1,6 @@
 # 1. Email notification configuration
 
-To receive email notifications, you need to fill in the part of the configuration file responsible for sending emails.
+To receive email notifications, you need to fill in the part of the configuration file referring to sending emails
 
 Configuration template for email notifications:
 ```
@@ -15,37 +15,37 @@ Configuration template for email notifications:
     "recipient": "..."  
 }
 ``` 
-Next, we will consider setting up email notifications using the gmail mail service as an example:
+Next, we will consider setting up email notifications using the Gmail service as an example:
 
-* "host" - The SMTP server to connect to. For gmail it is "smtp.gmail.com"
+* "host" - The SMTP server to connect to (_For Gmail it is "smtp.gmail.com"_)
 
-* "port" - The SMTP server port to connect to. We use 465
+* "port" - The SMTP server port to connect to (_Use 465_)
 
-* "username" - User to authenticate to the SMTP server. We use gmail name
+* "username" - User to authenticate to the SMTP server (_Use Gmail name_)
 
-* "password":
-1. Go to https://myaccount.google.com/security
-2. Choose "App Passwords"
+* "password" - User's password for authentication. To generate a password, you need:
+  1. Go to https://myaccount.google.com/security
+  2. Choose "App Passwords"
 
-![Image 3](https://user-images.githubusercontent.com/108834841/181620306-3762d1f0-b02d-45b1-96b4-0b07c65a4d9d.png)
+  ![Image 3](https://user-images.githubusercontent.com/108834841/181620306-3762d1f0-b02d-45b1-96b4-0b07c65a4d9d.png)
 
-3. In the "Select app" field, select "Mail"
-4. In the "Select device" field, select "Windows computer"
-5. Click the "Generate" button
+  3. In the "Select app" field, select "Mail"
+  4. In the "Select device" field, select "Windows computer"
+  5. Click the "Generate" button
 
-![Image 4](https://user-images.githubusercontent.com/108834841/181620611-aa6d1695-1765-4a26-86a0-cc20bdd74b35.png)
+  ![Image 4](https://user-images.githubusercontent.com/108834841/181620611-aa6d1695-1765-4a26-86a0-cc20bdd74b35.png)
 
-6. Add the generated password to the "password" field of the configuration file
+  6. Add the generated password to the "password" field of the configuration file
 
-![Image 5](https://user-images.githubusercontent.com/108834841/181620673-3e3c3cfb-aa74-4407-be47-6561d46a1981.png)
+  ![Image 5](https://user-images.githubusercontent.com/108834841/181620673-3e3c3cfb-aa74-4407-be47-6561d46a1981.png)
 
 * "securityProtocol": (optional: can be omitted or set to null) - one of the following security protocols:
-   * SSL - use SSL to connect (make sure the SSL port is used)
-   * STARTTLS - use of the STARTTLS command (if supported by the server) to switch the connection to a TLS-protected connection before issuing any login commands. If the server does not support STARTTLS, the connection continues without the use of TLS
+   * **SSL** - use SSL to connect (make sure the SSL port is used)
+   * **STARTTLS** - use of the STARTTLS command (if supported by the server) to switch the connection to a TLS-protected connection before issuing any login commands. If the server does not support STARTTLS, the connection continues without the use of TLS
 
-* "from" - Email address to use for SMTP MAIL command, this sets the envelope return address. We use gmail name.
+* "from" - Sender's email (_Use Gmail name_)
 
-* "recipient" - Comma-separated list of recipient email addresses (_In the "recipient" field, you can specify a list of email addresses - a@a.a, b@b.b, c@c.c ..._)
+* "recipient" - Recipient email (_In the "recipient" field, you can specify a list of email addresses - a@a.a, b@b.b, c@c.c ..._)
 
 The final configuration will look like this:
 
@@ -62,15 +62,15 @@ The final configuration will look like this:
 }
 ``` 
 
-# 2. Add allure-notifications.jar to your autotests project<br/>
+# 2. Adding allure-notifications.jar to your autotests project<br/>
 * Download latest release https://github.com/qa-guru/allure-notifications/releases
-or build .jar yourself:<br/>
+or build .jar<br/>
 `gradle jar` -> `build/libs/allure-notifications-*.jar`
-* Put allure-notifications-*.jar in your in your autotests project root (sorry, but kiss).
+* Put allure-notifications-*.jar in your in your autotests project root
 
 # 3. Configure Jenkins (for example)
-* Install Post build plugin https://plugins.jenkins.io/postbuild-task:
-* Run .jar in postbuild task, after allure-report is generated (!!!).<br/> 
+* Install Post build plugin https://plugins.jenkins.io/postbuild-task
+* Run .jar in postbuild task, after allure-report is generated (!!!)
 
 ![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/jenkins_config.png)
 
