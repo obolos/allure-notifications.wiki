@@ -17,7 +17,7 @@ Configuration template for telegram bot notifications:
 
 Next, let's look at how to get this data
 
-###  Token
+###  1.1. Token
 1. Chat with @BotFather and he will give you a bot
 
 <img src="https://user-images.githubusercontent.com/108834841/184680749-1e6b2950-74ad-422a-811f-550464f7e542.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/184680749-1e6b2950-74ad-422a-811f-550464f7e542.png" width="300" height="350" />
@@ -25,7 +25,7 @@ Next, let's look at how to get this data
 2. Remember the <b>token</b> you got from @BotFather
 <img src="https://user-images.githubusercontent.com/108834841/184681969-d6cd540b-3d92-4a85-a17a-fb3003c39907.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/184681969-d6cd540b-3d92-4a85-a17a-fb3003c39907.png" width="300" height="350" />
 
-###  Chat
+###  1.2. Chat
 
 1. Add bot to your telegram chat
 
