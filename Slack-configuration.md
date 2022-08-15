@@ -38,7 +38,7 @@ Next, let's look at how to get this data
 <img src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_6.png" data-canonical-src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_6.png" width="600" height="500" />
 
 ###  1.2. Chat
-1. Create new channel in your Workspace (This our chat name value for "chat")<br/>
+1. Create new channel in your Workspace (This is value for "chat")<br/>
 <img src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_7.png" data-canonical-src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_7.png" width="600" height="500" />
 <br/>
 <br/>2. Add your APP to channel<br/>
