@@ -1,25 +1,45 @@
-1. Create APP
-2. Create new channel in your Workspace
-3. Add your APP to channel
-4. Add **allure-notifications.jar** to your autotests project
-5. Configure Jenkins (for example)
+# 1. Slack notification configuration
+
+To receive Slack notifications, you need to fill in the part of the configuration file referring to Slack
+
+Configuration template for Slack notifications:
+```
+"slack": {
+    "token": "...",
+    "chat": "...",
+    "replyTo": ""
+}
+``` 
+* "token" - Bot user OAuth token
+* "chat" - Chat name
+* "replyTo" - Leave the field blank
+
+Next, let's look at how to get this data
 
 ### 1. Create APP
 * Go to https://api.slack.com/apps & click Create New App <br/>
-![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_1.png)
+<img src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_1.png" data-canonical-src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_1.png" width="600" height="400" />
+
 * Give name for your app and select your Workspace<br/>
-![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_2.png)
+<img src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_2.png" data-canonical-src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_2.png" width="600" height="400" />
+
 * Open your app, go to OAuth & Permissions. Grant permissions **chat:write**, **files:write**<br/>
+<img src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_2.png" data-canonical-src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_2.png" width="600" height="400" />
 ![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_3.png)
 * Install it to your Workspace<br/>
+<img src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_2.png" data-canonical-src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_2.png" width="600" height="400" />
 ![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_4.png)
+<img src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_2.png" data-canonical-src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_2.png" width="600" height="400" />
 ![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_5.png)
 * Remember **app token**<br/>
+<img src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_2.png" data-canonical-src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_2.png" width="600" height="400" />
 ![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_6.png)
 ### 2. Create new channel in your Workspace
+<img src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_2.png" data-canonical-src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_2.png" width="600" height="400" />
 ![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_7.png)
 ### 3. Add your APP to channel<br/>
 * Add APP to Apps
+<img src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_2.png" data-canonical-src="https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_2.png" width="600" height="400" />
 ![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_8.png)
 * Go to APP profile and add it to channel<br/>
 ![](https://github.com/qa-guru/allure-notifications/raw/master/readme_images/slack_guide/Screenshot_9.png)
