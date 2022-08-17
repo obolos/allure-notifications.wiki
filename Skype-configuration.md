@@ -14,7 +14,7 @@ Configuration template for Skype notifications:
   }
 ``` 
 
-* "appId" - Appclication (client) ID
+* "appId" - Application (client) ID
 * "appSecret" - Client Secret
 * "serviceUrl" - The base URI for requests
 * "conversationId" - Conversation ID
