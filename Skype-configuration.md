@@ -23,7 +23,7 @@ Configuration template for Skype notifications:
 
 Next, let's look at how to get this data
 
-### 1. Create Skype Bot
+## 1. Create Skype Bot
 * Go to https://dev.botframework.com/bots and Sign In to your Microsoft account <br/>
 <img src="https://user-images.githubusercontent.com/108834841/185210565-d9720168-a5a9-4840-b5aa-b89f1969cd26.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185210565-d9720168-a5a9-4840-b5aa-b89f1969cd26.png" width="650" height="350" />
 
@@ -66,7 +66,7 @@ Next, let's look at how to get this data
 
 <img src="https://user-images.githubusercontent.com/108834841/185210998-04b3951a-e9a3-4c12-bf26-5c60b52fca6c.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185210998-04b3951a-e9a3-4c12-bf26-5c60b52fca6c.png" width="650" height="950" />
 
-### 2. Create channel
+## 2. Create channel
 * Delete Web Chat channel
 <img src="https://user-images.githubusercontent.com/108834841/185211017-7223b266-fdde-49e3-a1c7-14ebd6b22dde.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185211017-7223b266-fdde-49e3-a1c7-14ebd6b22dde.png" width="500" height="350" />
 <img src="https://user-images.githubusercontent.com/108834841/185211047-4071755b-85ab-4f0a-a42e-b97449d157d2.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185211047-4071755b-85ab-4f0a-a42e-b97449d157d2.png" width="500" height="350" />
@@ -80,7 +80,7 @@ Next, let's look at how to get this data
 
 
 
-### 3. Add bot to Skype
+## 3. Add bot to Skype
 * Go to https://join.skype.com/bot/<app_id>
 * Click on Add to Contacts button
 <img src="https://user-images.githubusercontent.com/108834841/185211238-c6a5560d-88c3-46b1-8d00-d34d1fc3c316.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185211238-c6a5560d-88c3-46b1-8d00-d34d1fc3c316.png" width="500" height="350" />
@@ -93,7 +93,7 @@ Next, let's look at how to get this data
 
 
 
-### 4. Get conversation ID and Bot ID
+## 4. Get conversation ID and Bot ID
 * In your group mention your bot, e.g. `@myBot text` and press Enter
 <img src="https://user-images.githubusercontent.com/108834841/185211294-b4d98416-71ca-4f2f-841b-e93d9fa65251.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185211294-b4d98416-71ca-4f2f-841b-e93d9fa65251.png" width="800" height="350" />
 
@@ -140,5 +140,12 @@ The final configuration will look like this:
   }
 ```
 
+# 2. Adding allure-notifications.jar to your autotests project<br/>
+* Download latest release https://github.com/qa-guru/allure-notifications/releases
+or build .jar<br/>
+`gradle jar` -> `build/libs/allure-notifications-*.jar`
+* Put allure-notifications-*.jar in your in your autotests project root
 
+# 3. Email notification example
 
+<img src="https://user-images.githubusercontent.com/108834841/185211332-c84b74c8-5c29-4c3b-b608-07d46b8d615f.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185211332-c84b74c8-5c29-4c3b-b608-07d46b8d615f.png" width="400" height="400" />
