@@ -59,7 +59,7 @@ Next, let's look at how to get this data
 * Save secrets value 
 <img src="https://user-images.githubusercontent.com/108834841/185210938-27b51a16-ef46-4117-b80b-5f50be343477.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185210938-27b51a16-ef46-4117-b80b-5f50be343477.png" width="500" height="350" />
 
-* Return to https://dev.botframework.com/bots/new and paste Application ID and Select v1.3 Schema
+* Return to https://dev.botframework.com/bots/new and paste Application ID and select v1.3 Schema
 <img src="https://user-images.githubusercontent.com/108834841/185210967-b8c03f68-25e1-4d8f-a9f5-694c6ff2d953.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185210967-b8c03f68-25e1-4d8f-a9f5-694c6ff2d953.png" width="500" height="350" />
 
 * Agree with service terms and click on Register
