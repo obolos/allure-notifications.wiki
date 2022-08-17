@@ -146,6 +146,6 @@ or build .jar<br/>
 `gradle jar` -> `build/libs/allure-notifications-*.jar`
 * Put allure-notifications-*.jar in your in your autotests project root
 
-# 3. Email notification example
+# 3. Skype notification example
 
 <img src="https://user-images.githubusercontent.com/108834841/185211332-c84b74c8-5c29-4c3b-b608-07d46b8d615f.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185211332-c84b74c8-5c29-4c3b-b608-07d46b8d615f.png" width="400" height="400" />
