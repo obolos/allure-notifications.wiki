@@ -1,4 +1,4 @@
-| Service | Link |
+| Service | Wiki Link |
 | ------------ | ------- |
 | Email | [Email-configuration](https://github.com/qa-guru/allure-notifications/wiki/Email-configuration)|
 | Mattermost| [Mattermost-configuration](https://github.com/qa-guru/allure-notifications/wiki/Mattermost-configuration)|
