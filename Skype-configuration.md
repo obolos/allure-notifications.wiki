@@ -148,4 +148,4 @@ or build .jar<br/>
 
 # 3. Skype notification example
 
-<img src="https://user-images.githubusercontent.com/108834841/185211332-c84b74c8-5c29-4c3b-b608-07d46b8d615f.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185211332-c84b74c8-5c29-4c3b-b608-07d46b8d615f.png" width="400" height="600" />
+<img src="https://user-images.githubusercontent.com/108834841/185211332-c84b74c8-5c29-4c3b-b608-07d46b8d615f.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185211332-c84b74c8-5c29-4c3b-b608-07d46b8d615f.png" width="600" height="400" />
