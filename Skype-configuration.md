@@ -1,6 +1,6 @@
 # 1. Skype notification configuration
 
-To receive Skype notifications, you need to fill in the part of the configuration file referring to sending Skype
+To receive Skype notifications, you need to fill in the part of the configuration file referring to Skype
 
 Configuration template for Skype notifications:
 ```
