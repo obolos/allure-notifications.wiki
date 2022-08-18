@@ -152,7 +152,7 @@ Next, let's look at how to get this data
 
 * Click on "Info" and copy this **chat id**. You will need this ID for configuration steps later
 
-<img src="https://user-images.githubusercontent.com/108834841/185477382-a6dce126-4775-443c-baad-a09d862f0ec0.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185477382-a6dce126-4775-443c-baad-a09d862f0ec0.png" width="850" height="500" /><br/>
+<img src="https://user-images.githubusercontent.com/108834841/185477382-a6dce126-4775-443c-baad-a09d862f0ec0.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185477382-a6dce126-4775-443c-baad-a09d862f0ec0.png" width="900" height="500" /><br/>
 
 <br/>
 
