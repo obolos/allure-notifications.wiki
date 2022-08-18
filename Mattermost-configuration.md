@@ -136,5 +136,41 @@ Next, let's look at how to get this data
 
 <img src="https://user-images.githubusercontent.com/108834841/185475097-4bc69983-45e4-46b2-b4de-67c0b98546e7.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185475097-4bc69983-45e4-46b2-b4de-67c0b98546e7.png" width="550" height="400" /><br/>
 
+<br/>
 
+* Confirm invitation for bot
 
+<img src="https://user-images.githubusercontent.com/108834841/185475554-471f0f56-ed8a-4dd4-9ed3-23ca340e51c1.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185475554-471f0f56-ed8a-4dd4-9ed3-23ca340e51c1.png" width="650" height="400" /><br/>
+
+<br/>
+
+* Click on "Add members to this private channel", found and add your bot
+
+<img src="https://user-images.githubusercontent.com/108834841/185476925-de6e44a1-b1ef-440f-92f4-202e8b87cf42.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185476925-de6e44a1-b1ef-440f-92f4-202e8b87cf42.png" width="750" height="400" /><br/>
+
+<br/>
+
+* Click on "Info" and copy this **chat id**. You will need this ID for configuration steps later
+
+<img src="https://user-images.githubusercontent.com/108834841/185477382-a6dce126-4775-443c-baad-a09d862f0ec0.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185477382-a6dce126-4775-443c-baad-a09d862f0ec0.png" width="850" height="500" /><br/>
+
+<br/>
+
+The final configuration will look like this:
+```
+   "mattermost": {
+    "url": "allurenotification.cloud.mattermost.com",
+    "token": "o1b4d6sceifazdoa1xd1bqgg2a",
+    "chat": "u2u6edx22prddm22zb1z2kdqhr"
+  }
+```
+
+# 2. Adding allure-notifications.jar to your autotests project<br/>
+* Download latest release https://github.com/qa-guru/allure-notifications/releases
+or build .jar<br/>
+`gradle jar` -> `build/libs/allure-notifications-*.jar`
+* Put allure-notifications-*.jar in your in your autotests project root
+
+# 3. Mattermostbot notification example
+
+<img src="https://user-images.githubusercontent.com/108834841/185478179-7ab156fb-4b79-4881-9aa1-331c7ddbc370.png" data-canonical-src="https://user-images.githubusercontent.com/108834841/185478179-7ab156fb-4b79-4881-9aa1-331c7ddbc370.png" width="950" height="500" /><br/>
