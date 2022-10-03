@@ -27,7 +27,7 @@ Next, let's look at how to get this data
 
 ###  1.2. Chat
 
-1. Add bot to your telegram chat
+1. Add bot to your telegram chat (and make it admin)
 
 2. Get <b>telegram chat id</b>, you can find it here -> https://api.telegram.org/botXXX:YYYYY/getUpdates
 (replace the XXX: YYYYY with your BOT HTTP API Token you just got from the Telegram BotFather)
